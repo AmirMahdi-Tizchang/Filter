@@ -27,6 +27,7 @@ Run the program:
 
 ## Project Structure
 
+```
 filter/
 ├── filter.c       # Main program
 ├── helpers.c      # Helper functions for filters
@@ -34,6 +35,7 @@ filter/
 ├── images/        # Example BMP images
 ├── README.md
 └── LICENSE
+```
 
 ## License
 
